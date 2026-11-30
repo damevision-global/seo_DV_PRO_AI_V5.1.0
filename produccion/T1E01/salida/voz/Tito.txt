@@ -1,0 +1,8 @@
+# Tito — Hombre 30 años, comercial exagerado, sonrisa en la voz
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P042_1] Esto, don Ramón, es impacto visual. Drones, efectos, 4K.
+[E01_P044_1] Tres mil euros y lo tiene el viernes.
+[E01_P045_1] Bueno… siempre puede ir a lo barato.
+[E01_P131_1] Don Ramón, última oferta: mil quinientos y le pongo un dron.
+[E01_P132_1] Ah… ¿lluvia y una señora? Bonito. Para un funeral.

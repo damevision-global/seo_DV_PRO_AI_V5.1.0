@@ -1,0 +1,6 @@
+# Carmen — Mujer 80 años, tierna, voz suave y algo temblorosa
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P091_1] Cuarenta años, hija. Aquí conocí a mi marido. Aquí lloré cuando se fue.
+[E01_P092_1] Aquí nunca he estado sola.
+[E01_P108_1] ¿Así? ¿Sonrío ya?

@@ -1,0 +1,7 @@
+# Lucía — Mujer 22 años, alegre, directa
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P003_1] ¡Vera! Están todos. Hasta el panadero ha cerrado antes.
+[E01_P088_2] Era la taza de mi abuela.
+[E01_P089_1] Cada mañana, el abuelo le servía el primer café del día en esa taza. Ahora la limpia… y la vuelve a guardar.
+[E01_P152_1] ¡Abuelo! Doce mil visitas. Y la gente comenta: mañana voy con mi madre.

@@ -1,0 +1,8 @@
+# VO-V — Misma voz de Vera, narración íntima, más pausada
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P021_1] Desde pequeña quise contar historias.
+[E01_P022_1] El problema es que nadie te deja contarlas… hasta que ya has contado una.
+[E01_P154_1] No necesité el equipo más caro. Solo necesité mirar mejor.
+[E01_P155_1] A veces, solo necesitas contar bien tu historia.
+[E01_P159_1] Las grandes ideas merecen verse.

@@ -1,0 +1,16 @@
+# Ramón — Hombre 68 años, grave, pausado, orgulloso
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P007_1] Vera…
+[E01_P024_1] ¿Usted es DameVisión?
+[E01_P028_1] Mi mujer y yo abrimos Café con Alma hace cuarenta y dos años. Ella murió hace tres.
+[E01_P030_1] El sábado abren un MegaCoffee justo enfrente. Café a un euro, luces, música.
+[E01_P031_1] Mi nieta dice que necesito un anuncio para redes. Necesitamos un anuncio para nuestra cafetería.
+[E01_P032_2] Para el sábado.
+[E01_P034_1] Trescientos euros. Y café gratis mientras viva.
+[E01_P037_1] Una cosa, señorita. No quiero lástima. Quiero que la gente vuelva.
+[E01_P044_2] No tengo tres mil euros.
+[E01_P134_1] Quizá… necesito algo más moderno, señorita.
+[E01_P139_1] Vera…
+[E01_P150_1] El primer café de la nueva etapa es para usted.
+[E01_P151_2] ¡Perfecto!

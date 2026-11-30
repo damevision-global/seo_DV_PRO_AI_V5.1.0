@@ -1,0 +1,49 @@
+# Vera — Mujer 25 años, español de España, cálida, rápida, se ríe de sí misma
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P004_1] Perfecto. Sin presión. Cero presión.
+[E01_P008_1] No, no, no, no…
+[E01_P015_1] Gracias por su propuesta, pero buscamos un perfil con más experiencia…
+[E01_P016_1] …con más equipo… con más presupuesto.
+[E01_P017_1] Con más todo. Genial.
+[E01_P019_1] Tú también llevas años sin trabajar, ¿eh?
+[E01_P025_1] ¡Sí! Bueno, soy yo. Toda yo. Somos… yo. Pase.
+[E01_P029_1] Lo siento mucho.
+[E01_P032_1] ¿Para cuándo?
+[E01_P033_1] Eso es… pasado mañana… ¿Y el presupuesto?
+[E01_P036_1] ¡Acepto el reto!
+[E01_P039_1] Tres días. Trescientos euros. Una cámara de segunda mano.
+[E01_P040_1] ¿Qué puede salir mal?
+[E01_P048_1] Si ellos ponen drones, yo pongo… muchos drones imaginarios.
+[E01_P056_1] ¡Necesito algo épico! ¡Más épico!
+[E01_P057_1] ¿Por qué no se siente épico?
+[E01_P059_1] …Vale. Eso sí ha sido épico.
+[E01_P064_1] ¿Quién… qué… eres?
+[E01_P067_1] ¿Mi abuelo hacía robots?
+[E01_P069_2] Un anuncio épico para salvar una cafetería. Con drones, efectos, explosiones…
+[E01_P070_2] De… de café. Y de que es épico.
+[E01_P076_1] Pero no tengo dinero para efectos…
+[E01_P078_1] Alguien… algo… momento verdadero.
+[E01_P080_1] ¿Mirar qué?
+[E01_P088_1] ¿Por qué la guarda?
+[E01_P090_1] ¿Cuánto tiempo lleva viniendo aquí?
+[E01_P094_1] No es un anuncio de café. Es una cafetería con alma…
+[E01_P095_1] En Café con Alma, nadie toma café solo.
+[E01_P097_2] Antes tenía cuarenta y siete. Y un cohete.
+[E01_P098_2] Ocho. Carmen llega a las ocho. Lucía ya le tiene el café.
+[E01_P099_1] El corazón en la espuma. Las manos de Carmen. Ramón y la taza de la abuela.
+[E01_P100_2] Ramón saca la taza… y le sirve en ella el primer café a Carmen.
+[E01_P102_1] Plano corto, luz cálida… luz de ventana. Sin focos. Sin drones.
+[E01_P105_1] ¡No! Necesitaba luz de ventana, sol, calidez…
+[E01_P110_1] Cuénteme cómo conoció a su marido.
+[E01_P112_1] ¡Me quedan treinta segundos!
+[E01_P117_1] Captura la esencia.
+[E01_P119_1] Ya, ya…
+[E01_P125_1] Ahora cobra sentido.
+[E01_P127_1] ¿Eso también te lo enseñó mi abuelo?
+[E01_P135_1] Lo sabía. Necesitaba más equipo, más efectos, más todo…
+[E01_P137_1] Entonces que no lo vea solo. Que lo vea con todo el barrio.
+[E01_P141_1] ¿Puedes…?
+[E01_P151_1] Don Ramón… ¿entonces?
+[E01_P156_1] ¿Y ahora qué?
+[E01_P158_1] Y ahora… ¡a por el siguiente!

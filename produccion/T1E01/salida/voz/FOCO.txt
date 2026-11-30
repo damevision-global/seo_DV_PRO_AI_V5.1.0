@@ -1,0 +1,36 @@
+# FOCO — Voz robótica suave y grave, calmada, humor seco (ligero filtro metálico)
+# Exporta cada línea como voz/<ID>.mp3
+
+[E01_P009_1] ¿Recuerdas lo que te dije?
+[E01_P063_1] Sistema… iniciado. Batería: tres por ciento. Polvo: noventa y siete por ciento.
+[E01_P065_1] Soy FOCO. Tu abuelo me programó para ayudar a quien de verdad quisiera contar historias.
+[E01_P066_1] Veo que llego a tiempo.
+[E01_P068_1] Tu abuelo hacía películas de bodas con una cámara y mucha paciencia. Yo era su ayudante.
+[E01_P069_1] ¿Qué estás intentando hacer?
+[E01_P070_1] ¿Y de qué trata?
+[E01_P071_1] Primero, una historia.
+[E01_P073_1] La gente no recuerda efectos. Recuerda cómo la hiciste sentir.
+[E01_P074_1] Esto impresiona tres segundos.
+[E01_P075_1] Esto se recuerda tres años.
+[E01_P076_2] Perfecto. Así no te distraen.
+[E01_P077_1] Una historia necesita tres cosas: alguien que quiera algo, algo que se lo impida y un momento verdadero.
+[E01_P079_1] Conecta con emociones. Y para eso hay que ir a mirar.
+[E01_P080_2] Lo que nadie está mirando.
+[E01_P082_1] No grabes todavía. Observa.
+[E01_P093_1] Ahí está.
+[E01_P094_2] …donde nadie toma café solo.
+[E01_P097_1] ¿Cuántos planos necesitas?
+[E01_P098_1] ¿Y ahora?
+[E01_P100_1] ¿Qué final?
+[E01_P101_1] Tu abuelo habría llorado.
+[E01_P103_1] Ahora estás dirigiendo.
+[E01_P106_1] La lluvia también cuenta historias. Gotas en el cristal, vapor del café… Acércate.
+[E01_P109_1] No la dirijas. Háblale.
+[E01_P112_2] Una toma. La buena.
+[E01_P117_2] La has capturado.
+[E01_P126_1] El montaje no es añadir. Es quitar todo lo que no es verdad.
+[E01_P128_1] No. Eso se lo enseñé yo a él.
+[E01_P136_1] ¿Viste su cara? No tenía expresión porque estaba aguantando. Por eso dijo que no.
+[E01_P140_1] Una historia no necesita equipo. Necesita a alguien que la cuente.
+[E01_P142_1] Batería al cuarenta por ciento. Lo justo para una historia.
+[E01_P158_2] Voy a necesitar más batería.
