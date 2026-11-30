@@ -1,0 +1,2049 @@
+{
+ "shots": [
+  {
+   "id": "E01_P001",
+   "start": 0.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P002",
+   "start": 10.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P003",
+   "start": 20.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P004",
+   "start": 30.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P005",
+   "start": 40.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P006",
+   "start": 50.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P007",
+   "start": 60.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P008",
+   "start": 70.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P009",
+   "start": 80.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E00"
+  },
+  {
+   "id": "E01_P010",
+   "start": 90.0,
+   "dur": 10,
+   "fmt": "G",
+   "scene": "E01"
+  },
+  {
+   "id": "E01_P011",
+   "start": 100.0,
+   "dur": 5,
+   "fmt": "G",
+   "scene": "E01"
+  },
+  {
+   "id": "E01_P012",
+   "start": 105.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P013",
+   "start": 115.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P014",
+   "start": 125.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P015",
+   "start": 135.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P016",
+   "start": 145.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P017",
+   "start": 155.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P018",
+   "start": 165.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P019",
+   "start": 175.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P020",
+   "start": 185.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P021",
+   "start": 195.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P022",
+   "start": 205.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P023",
+   "start": 215.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E02"
+  },
+  {
+   "id": "E01_P024",
+   "start": 225.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P025",
+   "start": 235.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P026",
+   "start": 245.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P027",
+   "start": 255.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P028",
+   "start": 265.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P029",
+   "start": 275.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P030",
+   "start": 285.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P031",
+   "start": 295.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P032",
+   "start": 305.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P033",
+   "start": 315.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P034",
+   "start": 325.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P035",
+   "start": 335.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P036",
+   "start": 345.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P037",
+   "start": 355.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P038",
+   "start": 365.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P039",
+   "start": 375.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P040",
+   "start": 385.0,
+   "dur": 5,
+   "fmt": "V",
+   "scene": "E03"
+  },
+  {
+   "id": "E01_P041",
+   "start": 390.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P042",
+   "start": 400.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P043",
+   "start": 410.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P044",
+   "start": 420.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P045",
+   "start": 430.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P046",
+   "start": 440.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P047",
+   "start": 450.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P048",
+   "start": 460.0,
+   "dur": 5,
+   "fmt": "V",
+   "scene": "E04"
+  },
+  {
+   "id": "E01_P049",
+   "start": 465.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P050",
+   "start": 475.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P051",
+   "start": 485.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P052",
+   "start": 495.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P053",
+   "start": 505.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P054",
+   "start": 515.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P055",
+   "start": 525.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P056",
+   "start": 535.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P057",
+   "start": 545.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P058",
+   "start": 555.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P059",
+   "start": 565.0,
+   "dur": 5,
+   "fmt": "V",
+   "scene": "E05"
+  },
+  {
+   "id": "E01_P060",
+   "start": 570.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P061",
+   "start": 580.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P062",
+   "start": 590.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P063",
+   "start": 600.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P064",
+   "start": 610.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P065",
+   "start": 620.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P066",
+   "start": 630.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P067",
+   "start": 640.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P068",
+   "start": 650.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P069",
+   "start": 660.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P070",
+   "start": 670.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P071",
+   "start": 680.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E06"
+  },
+  {
+   "id": "E01_P072",
+   "start": 690.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P073",
+   "start": 700.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P074",
+   "start": 710.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P075",
+   "start": 720.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P076",
+   "start": 730.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P077",
+   "start": 740.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P078",
+   "start": 750.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P079",
+   "start": 760.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P080",
+   "start": 770.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E07"
+  },
+  {
+   "id": "E01_P081",
+   "start": 780.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P082",
+   "start": 790.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P083",
+   "start": 800.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P084",
+   "start": 810.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P085",
+   "start": 820.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P086",
+   "start": 830.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P087",
+   "start": 840.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P088",
+   "start": 850.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P089",
+   "start": 860.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P090",
+   "start": 870.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P091",
+   "start": 880.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P092",
+   "start": 890.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P093",
+   "start": 900.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P094",
+   "start": 910.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P095",
+   "start": 920.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E08"
+  },
+  {
+   "id": "E01_P096",
+   "start": 930.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P097",
+   "start": 940.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P098",
+   "start": 950.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P099",
+   "start": 960.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P100",
+   "start": 970.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P101",
+   "start": 980.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P102",
+   "start": 990.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P103",
+   "start": 1000.0,
+   "dur": 5,
+   "fmt": "V",
+   "scene": "E09"
+  },
+  {
+   "id": "E01_P104",
+   "start": 1005.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P105",
+   "start": 1015.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P106",
+   "start": 1025.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P107",
+   "start": 1035.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P108",
+   "start": 1045.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P109",
+   "start": 1055.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P110",
+   "start": 1065.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P111",
+   "start": 1075.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P112",
+   "start": 1085.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P113",
+   "start": 1095.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P114",
+   "start": 1105.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P115",
+   "start": 1115.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P116",
+   "start": 1125.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P117",
+   "start": 1135.0,
+   "dur": 5,
+   "fmt": "V",
+   "scene": "E10"
+  },
+  {
+   "id": "E01_P118",
+   "start": 1140.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P119",
+   "start": 1150.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P120",
+   "start": 1160.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P121",
+   "start": 1170.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P122",
+   "start": 1180.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P123",
+   "start": 1190.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P124",
+   "start": 1200.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P125",
+   "start": 1210.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P126",
+   "start": 1220.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P127",
+   "start": 1230.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P128",
+   "start": 1240.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E11"
+  },
+  {
+   "id": "E01_P129",
+   "start": 1250.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P130",
+   "start": 1260.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P131",
+   "start": 1270.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P132",
+   "start": 1280.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P133",
+   "start": 1290.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P134",
+   "start": 1300.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P135",
+   "start": 1310.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P136",
+   "start": 1320.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P137",
+   "start": 1330.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E12"
+  },
+  {
+   "id": "E01_P138",
+   "start": 1340.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P139",
+   "start": 1350.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P140",
+   "start": 1360.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P141",
+   "start": 1370.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P142",
+   "start": 1380.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P143",
+   "start": 1390.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P144",
+   "start": 1400.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P145",
+   "start": 1410.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P146",
+   "start": 1420.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P147",
+   "start": 1430.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P148",
+   "start": 1440.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P149",
+   "start": 1450.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E13"
+  },
+  {
+   "id": "E01_P150",
+   "start": 1460.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P151",
+   "start": 1470.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P152",
+   "start": 1480.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P153",
+   "start": 1490.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P154",
+   "start": 1500.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P155",
+   "start": 1510.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E14"
+  },
+  {
+   "id": "E01_P156",
+   "start": 1520.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E15"
+  },
+  {
+   "id": "E01_P157",
+   "start": 1530.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E15"
+  },
+  {
+   "id": "E01_P158",
+   "start": 1540.0,
+   "dur": 10,
+   "fmt": "V",
+   "scene": "E15"
+  },
+  {
+   "id": "E01_P159",
+   "start": 1550.0,
+   "dur": 10,
+   "fmt": "H",
+   "scene": "E15"
+  },
+  {
+   "id": "E01_P160",
+   "start": 1560.0,
+   "dur": 5,
+   "fmt": "G",
+   "scene": "E15"
+  },
+  {
+   "id": "E01_P161",
+   "start": 1565.0,
+   "dur": 10,
+   "fmt": "G",
+   "scene": "E16"
+  },
+  {
+   "id": "E01_P162",
+   "start": 1575.0,
+   "dur": 5,
+   "fmt": "G",
+   "scene": "E16"
+  }
+ ],
+ "lines": [
+  {
+   "id": "E01_P003_1",
+   "plano": "E01_P003",
+   "hablante": "Lucía",
+   "inicio": 20.5,
+   "fin": 29.5,
+   "texto": "¡Vera! Están todos. Hasta el panadero ha cerrado antes."
+  },
+  {
+   "id": "E01_P004_1",
+   "plano": "E01_P004",
+   "hablante": "Vera",
+   "inicio": 30.5,
+   "fin": 39.5,
+   "texto": "Perfecto. Sin presión. Cero presión."
+  },
+  {
+   "id": "E01_P007_1",
+   "plano": "E01_P007",
+   "hablante": "Ramón",
+   "inicio": 60.5,
+   "fin": 69.5,
+   "texto": "Vera…"
+  },
+  {
+   "id": "E01_P008_1",
+   "plano": "E01_P008",
+   "hablante": "Vera",
+   "inicio": 70.5,
+   "fin": 79.5,
+   "texto": "No, no, no, no…"
+  },
+  {
+   "id": "E01_P009_1",
+   "plano": "E01_P009",
+   "hablante": "FOCO",
+   "inicio": 80.5,
+   "fin": 89.5,
+   "texto": "¿Recuerdas lo que te dije?"
+  },
+  {
+   "id": "E01_P015_1",
+   "plano": "E01_P015",
+   "hablante": "Vera",
+   "inicio": 135.5,
+   "fin": 144.5,
+   "texto": "Gracias por su propuesta, pero buscamos un perfil con más experiencia…"
+  },
+  {
+   "id": "E01_P016_1",
+   "plano": "E01_P016",
+   "hablante": "Vera",
+   "inicio": 145.5,
+   "fin": 154.5,
+   "texto": "…con más equipo… con más presupuesto."
+  },
+  {
+   "id": "E01_P017_1",
+   "plano": "E01_P017",
+   "hablante": "Vera",
+   "inicio": 155.5,
+   "fin": 164.5,
+   "texto": "Con más todo. Genial."
+  },
+  {
+   "id": "E01_P019_1",
+   "plano": "E01_P019",
+   "hablante": "Vera",
+   "inicio": 175.5,
+   "fin": 184.5,
+   "texto": "Tú también llevas años sin trabajar, ¿eh?"
+  },
+  {
+   "id": "E01_P021_1",
+   "plano": "E01_P021",
+   "hablante": "VO-V",
+   "inicio": 195.5,
+   "fin": 204.5,
+   "texto": "Desde pequeña quise contar historias."
+  },
+  {
+   "id": "E01_P022_1",
+   "plano": "E01_P022",
+   "hablante": "VO-V",
+   "inicio": 205.5,
+   "fin": 214.5,
+   "texto": "El problema es que nadie te deja contarlas… hasta que ya has contado una."
+  },
+  {
+   "id": "E01_P024_1",
+   "plano": "E01_P024",
+   "hablante": "Ramón",
+   "inicio": 225.5,
+   "fin": 234.5,
+   "texto": "¿Usted es DameVisión?"
+  },
+  {
+   "id": "E01_P025_1",
+   "plano": "E01_P025",
+   "hablante": "Vera",
+   "inicio": 235.5,
+   "fin": 244.5,
+   "texto": "¡Sí! Bueno, soy yo. Toda yo. Somos… yo. Pase."
+  },
+  {
+   "id": "E01_P028_1",
+   "plano": "E01_P028",
+   "hablante": "Ramón",
+   "inicio": 265.5,
+   "fin": 274.5,
+   "texto": "Mi mujer y yo abrimos Café con Alma hace cuarenta y dos años. Ella murió hace tres."
+  },
+  {
+   "id": "E01_P029_1",
+   "plano": "E01_P029",
+   "hablante": "Vera",
+   "inicio": 275.5,
+   "fin": 284.5,
+   "texto": "Lo siento mucho."
+  },
+  {
+   "id": "E01_P030_1",
+   "plano": "E01_P030",
+   "hablante": "Ramón",
+   "inicio": 285.5,
+   "fin": 294.5,
+   "texto": "El sábado abren un MegaCoffee justo enfrente. Café a un euro, luces, música."
+  },
+  {
+   "id": "E01_P031_1",
+   "plano": "E01_P031",
+   "hablante": "Ramón",
+   "inicio": 295.5,
+   "fin": 304.5,
+   "texto": "Mi nieta dice que necesito un anuncio para redes. Necesitamos un anuncio para nuestra cafetería."
+  },
+  {
+   "id": "E01_P032_1",
+   "plano": "E01_P032",
+   "hablante": "Vera",
+   "inicio": 305.5,
+   "fin": 309.67857142857144,
+   "texto": "¿Para cuándo?"
+  },
+  {
+   "id": "E01_P032_2",
+   "plano": "E01_P032",
+   "hablante": "Ramón",
+   "inicio": 309.67857142857144,
+   "fin": 314.5,
+   "texto": "Para el sábado."
+  },
+  {
+   "id": "E01_P033_1",
+   "plano": "E01_P033",
+   "hablante": "Vera",
+   "inicio": 315.5,
+   "fin": 324.5,
+   "texto": "Eso es… pasado mañana… ¿Y el presupuesto?"
+  },
+  {
+   "id": "E01_P034_1",
+   "plano": "E01_P034",
+   "hablante": "Ramón",
+   "inicio": 325.5,
+   "fin": 334.5,
+   "texto": "Trescientos euros. Y café gratis mientras viva."
+  },
+  {
+   "id": "E01_P036_1",
+   "plano": "E01_P036",
+   "hablante": "Vera",
+   "inicio": 345.5,
+   "fin": 354.5,
+   "texto": "¡Acepto el reto!"
+  },
+  {
+   "id": "E01_P037_1",
+   "plano": "E01_P037",
+   "hablante": "Ramón",
+   "inicio": 355.5,
+   "fin": 364.5,
+   "texto": "Una cosa, señorita. No quiero lástima. Quiero que la gente vuelva."
+  },
+  {
+   "id": "E01_P039_1",
+   "plano": "E01_P039",
+   "hablante": "Vera",
+   "inicio": 375.5,
+   "fin": 384.5,
+   "texto": "Tres días. Trescientos euros. Una cámara de segunda mano."
+  },
+  {
+   "id": "E01_P040_1",
+   "plano": "E01_P040",
+   "hablante": "Vera",
+   "inicio": 385.5,
+   "fin": 389.5,
+   "texto": "¿Qué puede salir mal?"
+  },
+  {
+   "id": "E01_P042_1",
+   "plano": "E01_P042",
+   "hablante": "Tito",
+   "inicio": 400.5,
+   "fin": 409.5,
+   "texto": "Esto, don Ramón, es impacto visual. Drones, efectos, 4K."
+  },
+  {
+   "id": "E01_P044_1",
+   "plano": "E01_P044",
+   "hablante": "Tito",
+   "inicio": 420.5,
+   "fin": 425.9590163934426,
+   "texto": "Tres mil euros y lo tiene el viernes."
+  },
+  {
+   "id": "E01_P044_2",
+   "plano": "E01_P044",
+   "hablante": "Ramón",
+   "inicio": 425.9590163934426,
+   "fin": 429.5,
+   "texto": "No tengo tres mil euros."
+  },
+  {
+   "id": "E01_P045_1",
+   "plano": "E01_P045",
+   "hablante": "Tito",
+   "inicio": 430.5,
+   "fin": 439.5,
+   "texto": "Bueno… siempre puede ir a lo barato."
+  },
+  {
+   "id": "E01_P048_1",
+   "plano": "E01_P048",
+   "hablante": "Vera",
+   "inicio": 460.5,
+   "fin": 464.5,
+   "texto": "Si ellos ponen drones, yo pongo… muchos drones imaginarios."
+  },
+  {
+   "id": "E01_P056_1",
+   "plano": "E01_P056",
+   "hablante": "Vera",
+   "inicio": 535.5,
+   "fin": 544.5,
+   "texto": "¡Necesito algo épico! ¡Más épico!"
+  },
+  {
+   "id": "E01_P057_1",
+   "plano": "E01_P057",
+   "hablante": "Vera",
+   "inicio": 545.5,
+   "fin": 554.5,
+   "texto": "¿Por qué no se siente épico?"
+  },
+  {
+   "id": "E01_P059_1",
+   "plano": "E01_P059",
+   "hablante": "Vera",
+   "inicio": 565.5,
+   "fin": 569.5,
+   "texto": "…Vale. Eso sí ha sido épico."
+  },
+  {
+   "id": "E01_P063_1",
+   "plano": "E01_P063",
+   "hablante": "FOCO",
+   "inicio": 600.5,
+   "fin": 609.5,
+   "texto": "Sistema… iniciado. Batería: tres por ciento. Polvo: noventa y siete por ciento."
+  },
+  {
+   "id": "E01_P064_1",
+   "plano": "E01_P064",
+   "hablante": "Vera",
+   "inicio": 610.5,
+   "fin": 619.5,
+   "texto": "¿Quién… qué… eres?"
+  },
+  {
+   "id": "E01_P065_1",
+   "plano": "E01_P065",
+   "hablante": "FOCO",
+   "inicio": 620.5,
+   "fin": 629.5,
+   "texto": "Soy FOCO. Tu abuelo me programó para ayudar a quien de verdad quisiera contar historias."
+  },
+  {
+   "id": "E01_P066_1",
+   "plano": "E01_P066",
+   "hablante": "FOCO",
+   "inicio": 630.5,
+   "fin": 639.5,
+   "texto": "Veo que llego a tiempo."
+  },
+  {
+   "id": "E01_P067_1",
+   "plano": "E01_P067",
+   "hablante": "Vera",
+   "inicio": 640.5,
+   "fin": 649.5,
+   "texto": "¿Mi abuelo hacía robots?"
+  },
+  {
+   "id": "E01_P068_1",
+   "plano": "E01_P068",
+   "hablante": "FOCO",
+   "inicio": 650.5,
+   "fin": 659.5,
+   "texto": "Tu abuelo hacía películas de bodas con una cámara y mucha paciencia. Yo era su ayudante."
+  },
+  {
+   "id": "E01_P069_1",
+   "plano": "E01_P069",
+   "hablante": "FOCO",
+   "inicio": 660.5,
+   "fin": 662.9,
+   "texto": "¿Qué estás intentando hacer?"
+  },
+  {
+   "id": "E01_P069_2",
+   "plano": "E01_P069",
+   "hablante": "Vera",
+   "inicio": 662.9,
+   "fin": 669.5,
+   "texto": "Un anuncio épico para salvar una cafetería. Con drones, efectos, explosiones…"
+  },
+  {
+   "id": "E01_P070_1",
+   "plano": "E01_P070",
+   "hablante": "FOCO",
+   "inicio": 670.5,
+   "fin": 673.563829787234,
+   "texto": "¿Y de qué trata?"
+  },
+  {
+   "id": "E01_P070_2",
+   "plano": "E01_P070",
+   "hablante": "Vera",
+   "inicio": 673.563829787234,
+   "fin": 679.5,
+   "texto": "De… de café. Y de que es épico."
+  },
+  {
+   "id": "E01_P071_1",
+   "plano": "E01_P071",
+   "hablante": "FOCO",
+   "inicio": 680.5,
+   "fin": 689.5,
+   "texto": "Primero, una historia."
+  },
+  {
+   "id": "E01_P073_1",
+   "plano": "E01_P073",
+   "hablante": "FOCO",
+   "inicio": 700.5,
+   "fin": 709.5,
+   "texto": "La gente no recuerda efectos. Recuerda cómo la hiciste sentir."
+  },
+  {
+   "id": "E01_P074_1",
+   "plano": "E01_P074",
+   "hablante": "FOCO",
+   "inicio": 710.5,
+   "fin": 719.5,
+   "texto": "Esto impresiona tres segundos."
+  },
+  {
+   "id": "E01_P075_1",
+   "plano": "E01_P075",
+   "hablante": "FOCO",
+   "inicio": 720.5,
+   "fin": 729.5,
+   "texto": "Esto se recuerda tres años."
+  },
+  {
+   "id": "E01_P076_1",
+   "plano": "E01_P076",
+   "hablante": "Vera",
+   "inicio": 730.5,
+   "fin": 735.3571428571429,
+   "texto": "Pero no tengo dinero para efectos…"
+  },
+  {
+   "id": "E01_P076_2",
+   "plano": "E01_P076",
+   "hablante": "FOCO",
+   "inicio": 735.3571428571429,
+   "fin": 739.5,
+   "texto": "Perfecto. Así no te distraen."
+  },
+  {
+   "id": "E01_P077_1",
+   "plano": "E01_P077",
+   "hablante": "FOCO",
+   "inicio": 740.5,
+   "fin": 749.5,
+   "texto": "Una historia necesita tres cosas: alguien que quiera algo, algo que se lo impida y un momento verdadero."
+  },
+  {
+   "id": "E01_P078_1",
+   "plano": "E01_P078",
+   "hablante": "Vera",
+   "inicio": 750.5,
+   "fin": 759.5,
+   "texto": "Alguien… algo… momento verdadero."
+  },
+  {
+   "id": "E01_P079_1",
+   "plano": "E01_P079",
+   "hablante": "FOCO",
+   "inicio": 760.5,
+   "fin": 769.5,
+   "texto": "Conecta con emociones. Y para eso hay que ir a mirar."
+  },
+  {
+   "id": "E01_P080_1",
+   "plano": "E01_P080",
+   "hablante": "Vera",
+   "inicio": 770.5,
+   "fin": 773.1756756756756,
+   "texto": "¿Mirar qué?"
+  },
+  {
+   "id": "E01_P080_2",
+   "plano": "E01_P080",
+   "hablante": "FOCO",
+   "inicio": 773.1756756756756,
+   "fin": 779.5,
+   "texto": "Lo que nadie está mirando."
+  },
+  {
+   "id": "E01_P082_1",
+   "plano": "E01_P082",
+   "hablante": "FOCO",
+   "inicio": 790.5,
+   "fin": 799.5,
+   "texto": "No grabes todavía. Observa."
+  },
+  {
+   "id": "E01_P088_1",
+   "plano": "E01_P088",
+   "hablante": "Vera",
+   "inicio": 850.5,
+   "fin": 854.3863636363636,
+   "texto": "¿Por qué la guarda?"
+  },
+  {
+   "id": "E01_P088_2",
+   "plano": "E01_P088",
+   "hablante": "Lucía",
+   "inicio": 854.3863636363636,
+   "fin": 859.5,
+   "texto": "Era la taza de mi abuela."
+  },
+  {
+   "id": "E01_P089_1",
+   "plano": "E01_P089",
+   "hablante": "Lucía",
+   "inicio": 860.5,
+   "fin": 869.5,
+   "texto": "Cada mañana, el abuelo le servía el primer café del día en esa taza. Ahora la limpia… y la vuelve a guardar."
+  },
+  {
+   "id": "E01_P090_1",
+   "plano": "E01_P090",
+   "hablante": "Vera",
+   "inicio": 870.5,
+   "fin": 879.5,
+   "texto": "¿Cuánto tiempo lleva viniendo aquí?"
+  },
+  {
+   "id": "E01_P091_1",
+   "plano": "E01_P091",
+   "hablante": "Carmen",
+   "inicio": 880.5,
+   "fin": 889.5,
+   "texto": "Cuarenta años, hija. Aquí conocí a mi marido. Aquí lloré cuando se fue."
+  },
+  {
+   "id": "E01_P092_1",
+   "plano": "E01_P092",
+   "hablante": "Carmen",
+   "inicio": 890.5,
+   "fin": 899.5,
+   "texto": "Aquí nunca he estado sola."
+  },
+  {
+   "id": "E01_P093_1",
+   "plano": "E01_P093",
+   "hablante": "FOCO",
+   "inicio": 900.5,
+   "fin": 909.5,
+   "texto": "Ahí está."
+  },
+  {
+   "id": "E01_P094_1",
+   "plano": "E01_P094",
+   "hablante": "Vera",
+   "inicio": 910.5,
+   "fin": 916.35,
+   "texto": "No es un anuncio de café. Es una cafetería con alma…"
+  },
+  {
+   "id": "E01_P094_2",
+   "plano": "E01_P094",
+   "hablante": "FOCO",
+   "inicio": 916.35,
+   "fin": 919.5,
+   "texto": "…donde nadie toma café solo."
+  },
+  {
+   "id": "E01_P095_1",
+   "plano": "E01_P095",
+   "hablante": "Vera",
+   "inicio": 920.5,
+   "fin": 929.5,
+   "texto": "En Café con Alma, nadie toma café solo."
+  },
+  {
+   "id": "E01_P097_1",
+   "plano": "E01_P097",
+   "hablante": "FOCO",
+   "inicio": 940.5,
+   "fin": 943.9411764705883,
+   "texto": "¿Cuántos planos necesitas?"
+  },
+  {
+   "id": "E01_P097_2",
+   "plano": "E01_P097",
+   "hablante": "Vera",
+   "inicio": 943.9411764705883,
+   "fin": 949.5,
+   "texto": "Antes tenía cuarenta y siete. Y un cohete."
+  },
+  {
+   "id": "E01_P098_1",
+   "plano": "E01_P098",
+   "hablante": "FOCO",
+   "inicio": 950.5,
+   "fin": 951.7272727272727,
+   "texto": "¿Y ahora?"
+  },
+  {
+   "id": "E01_P098_2",
+   "plano": "E01_P098",
+   "hablante": "Vera",
+   "inicio": 951.7272727272727,
+   "fin": 959.5,
+   "texto": "Ocho. Carmen llega a las ocho. Lucía ya le tiene el café."
+  },
+  {
+   "id": "E01_P099_1",
+   "plano": "E01_P099",
+   "hablante": "Vera",
+   "inicio": 960.5,
+   "fin": 969.5,
+   "texto": "El corazón en la espuma. Las manos de Carmen. Ramón y la taza de la abuela."
+  },
+  {
+   "id": "E01_P100_1",
+   "plano": "E01_P100",
+   "hablante": "FOCO",
+   "inicio": 970.5,
+   "fin": 971.8378378378378,
+   "texto": "¿Qué final?"
+  },
+  {
+   "id": "E01_P100_2",
+   "plano": "E01_P100",
+   "hablante": "Vera",
+   "inicio": 971.8378378378378,
+   "fin": 979.5,
+   "texto": "Ramón saca la taza… y le sirve en ella el primer café a Carmen."
+  },
+  {
+   "id": "E01_P101_1",
+   "plano": "E01_P101",
+   "hablante": "FOCO",
+   "inicio": 980.5,
+   "fin": 989.5,
+   "texto": "Tu abuelo habría llorado."
+  },
+  {
+   "id": "E01_P102_1",
+   "plano": "E01_P102",
+   "hablante": "Vera",
+   "inicio": 990.5,
+   "fin": 999.5,
+   "texto": "Plano corto, luz cálida… luz de ventana. Sin focos. Sin drones."
+  },
+  {
+   "id": "E01_P103_1",
+   "plano": "E01_P103",
+   "hablante": "FOCO",
+   "inicio": 1000.5,
+   "fin": 1004.5,
+   "texto": "Ahora estás dirigiendo."
+  },
+  {
+   "id": "E01_P105_1",
+   "plano": "E01_P105",
+   "hablante": "Vera",
+   "inicio": 1015.5,
+   "fin": 1024.5,
+   "texto": "¡No! Necesitaba luz de ventana, sol, calidez…"
+  },
+  {
+   "id": "E01_P106_1",
+   "plano": "E01_P106",
+   "hablante": "FOCO",
+   "inicio": 1025.5,
+   "fin": 1034.5,
+   "texto": "La lluvia también cuenta historias. Gotas en el cristal, vapor del café… Acércate."
+  },
+  {
+   "id": "E01_P108_1",
+   "plano": "E01_P108",
+   "hablante": "Carmen",
+   "inicio": 1045.5,
+   "fin": 1054.5,
+   "texto": "¿Así? ¿Sonrío ya?"
+  },
+  {
+   "id": "E01_P109_1",
+   "plano": "E01_P109",
+   "hablante": "FOCO",
+   "inicio": 1055.5,
+   "fin": 1064.5,
+   "texto": "No la dirijas. Háblale."
+  },
+  {
+   "id": "E01_P110_1",
+   "plano": "E01_P110",
+   "hablante": "Vera",
+   "inicio": 1065.5,
+   "fin": 1074.5,
+   "texto": "Cuénteme cómo conoció a su marido."
+  },
+  {
+   "id": "E01_P112_1",
+   "plano": "E01_P112",
+   "hablante": "Vera",
+   "inicio": 1085.5,
+   "fin": 1090.8617021276596,
+   "texto": "¡Me quedan treinta segundos!"
+  },
+  {
+   "id": "E01_P112_2",
+   "plano": "E01_P112",
+   "hablante": "FOCO",
+   "inicio": 1090.8617021276596,
+   "fin": 1094.5,
+   "texto": "Una toma. La buena."
+  },
+  {
+   "id": "E01_P117_1",
+   "plano": "E01_P117",
+   "hablante": "Vera",
+   "inicio": 1135.5,
+   "fin": 1137.611111111111,
+   "texto": "Captura la esencia."
+  },
+  {
+   "id": "E01_P117_2",
+   "plano": "E01_P117",
+   "hablante": "FOCO",
+   "inicio": 1137.611111111111,
+   "fin": 1139.5,
+   "texto": "La has capturado."
+  },
+  {
+   "id": "E01_P119_1",
+   "plano": "E01_P119",
+   "hablante": "Vera",
+   "inicio": 1150.5,
+   "fin": 1159.5,
+   "texto": "Ya, ya…"
+  },
+  {
+   "id": "E01_P125_1",
+   "plano": "E01_P125",
+   "hablante": "Vera",
+   "inicio": 1210.5,
+   "fin": 1219.5,
+   "texto": "Ahora cobra sentido."
+  },
+  {
+   "id": "E01_P126_1",
+   "plano": "E01_P126",
+   "hablante": "FOCO",
+   "inicio": 1220.5,
+   "fin": 1229.5,
+   "texto": "El montaje no es añadir. Es quitar todo lo que no es verdad."
+  },
+  {
+   "id": "E01_P127_1",
+   "plano": "E01_P127",
+   "hablante": "Vera",
+   "inicio": 1230.5,
+   "fin": 1239.5,
+   "texto": "¿Eso también te lo enseñó mi abuelo?"
+  },
+  {
+   "id": "E01_P128_1",
+   "plano": "E01_P128",
+   "hablante": "FOCO",
+   "inicio": 1240.5,
+   "fin": 1249.5,
+   "texto": "No. Eso se lo enseñé yo a él."
+  },
+  {
+   "id": "E01_P131_1",
+   "plano": "E01_P131",
+   "hablante": "Tito",
+   "inicio": 1270.5,
+   "fin": 1279.5,
+   "texto": "Don Ramón, última oferta: mil quinientos y le pongo un dron."
+  },
+  {
+   "id": "E01_P132_1",
+   "plano": "E01_P132",
+   "hablante": "Tito",
+   "inicio": 1280.5,
+   "fin": 1289.5,
+   "texto": "Ah… ¿lluvia y una señora? Bonito. Para un funeral."
+  },
+  {
+   "id": "E01_P134_1",
+   "plano": "E01_P134",
+   "hablante": "Ramón",
+   "inicio": 1300.5,
+   "fin": 1309.5,
+   "texto": "Quizá… necesito algo más moderno, señorita."
+  },
+  {
+   "id": "E01_P135_1",
+   "plano": "E01_P135",
+   "hablante": "Vera",
+   "inicio": 1310.5,
+   "fin": 1319.5,
+   "texto": "Lo sabía. Necesitaba más equipo, más efectos, más todo…"
+  },
+  {
+   "id": "E01_P136_1",
+   "plano": "E01_P136",
+   "hablante": "FOCO",
+   "inicio": 1320.5,
+   "fin": 1329.5,
+   "texto": "¿Viste su cara? No tenía expresión porque estaba aguantando. Por eso dijo que no."
+  },
+  {
+   "id": "E01_P137_1",
+   "plano": "E01_P137",
+   "hablante": "Vera",
+   "inicio": 1330.5,
+   "fin": 1339.5,
+   "texto": "Entonces que no lo vea solo. Que lo vea con todo el barrio."
+  },
+  {
+   "id": "E01_P139_1",
+   "plano": "E01_P139",
+   "hablante": "Ramón",
+   "inicio": 1350.5,
+   "fin": 1359.5,
+   "texto": "Vera…"
+  },
+  {
+   "id": "E01_P140_1",
+   "plano": "E01_P140",
+   "hablante": "FOCO",
+   "inicio": 1360.5,
+   "fin": 1369.5,
+   "texto": "Una historia no necesita equipo. Necesita a alguien que la cuente."
+  },
+  {
+   "id": "E01_P141_1",
+   "plano": "E01_P141",
+   "hablante": "Vera",
+   "inicio": 1370.5,
+   "fin": 1379.5,
+   "texto": "¿Puedes…?"
+  },
+  {
+   "id": "E01_P142_1",
+   "plano": "E01_P142",
+   "hablante": "FOCO",
+   "inicio": 1380.5,
+   "fin": 1389.5,
+   "texto": "Batería al cuarenta por ciento. Lo justo para una historia."
+  },
+  {
+   "id": "E01_P150_1",
+   "plano": "E01_P150",
+   "hablante": "Ramón",
+   "inicio": 1460.5,
+   "fin": 1469.5,
+   "texto": "El primer café de la nueva etapa es para usted."
+  },
+  {
+   "id": "E01_P151_1",
+   "plano": "E01_P151",
+   "hablante": "Vera",
+   "inicio": 1470.5,
+   "fin": 1476.5967741935483,
+   "texto": "Don Ramón… ¿entonces?"
+  },
+  {
+   "id": "E01_P151_2",
+   "plano": "E01_P151",
+   "hablante": "Ramón",
+   "inicio": 1476.5967741935483,
+   "fin": 1479.5,
+   "texto": "¡Perfecto!"
+  },
+  {
+   "id": "E01_P152_1",
+   "plano": "E01_P152",
+   "hablante": "Lucía",
+   "inicio": 1480.5,
+   "fin": 1489.5,
+   "texto": "¡Abuelo! Doce mil visitas. Y la gente comenta: mañana voy con mi madre."
+  },
+  {
+   "id": "E01_P154_1",
+   "plano": "E01_P154",
+   "hablante": "VO-V",
+   "inicio": 1500.5,
+   "fin": 1509.5,
+   "texto": "No necesité el equipo más caro. Solo necesité mirar mejor."
+  },
+  {
+   "id": "E01_P155_1",
+   "plano": "E01_P155",
+   "hablante": "VO-V",
+   "inicio": 1510.5,
+   "fin": 1519.5,
+   "texto": "A veces, solo necesitas contar bien tu historia."
+  },
+  {
+   "id": "E01_P156_1",
+   "plano": "E01_P156",
+   "hablante": "Vera",
+   "inicio": 1520.5,
+   "fin": 1529.5,
+   "texto": "¿Y ahora qué?"
+  },
+  {
+   "id": "E01_P158_1",
+   "plano": "E01_P158",
+   "hablante": "Vera",
+   "inicio": 1540.5,
+   "fin": 1545.078947368421,
+   "texto": "Y ahora… ¡a por el siguiente!"
+  },
+  {
+   "id": "E01_P158_2",
+   "plano": "E01_P158",
+   "hablante": "FOCO",
+   "inicio": 1545.078947368421,
+   "fin": 1549.5,
+   "texto": "Voy a necesitar más batería."
+  },
+  {
+   "id": "E01_P159_1",
+   "plano": "E01_P159",
+   "hablante": "VO-V",
+   "inicio": 1550.5,
+   "fin": 1559.5,
+   "texto": "Las grandes ideas merecen verse."
+  }
+ ],
+ "shorts": [
+  {
+   "name": "01_el_apagon",
+   "start": 0.0,
+   "end": 90.0
+  },
+  {
+   "name": "02_y_de_que_trata",
+   "start": 570.0,
+   "end": 690.0
+  },
+  {
+   "name": "03_tres_cosas_historia",
+   "start": 690.0,
+   "end": 780.0
+  },
+  {
+   "name": "04_la_taza_de_la_abuela",
+   "start": 780.0,
+   "end": 930.0
+  },
+  {
+   "name": "05_no_la_dirijas",
+   "start": 1005.0,
+   "end": 1140.0
+  },
+  {
+   "name": "06_montar_es_quitar",
+   "start": 1140.0,
+   "end": 1250.0
+  },
+  {
+   "name": "07_el_estreno",
+   "start": 1340.0,
+   "end": 1460.0
+  }
+ ]
+}
